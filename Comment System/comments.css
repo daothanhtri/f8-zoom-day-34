@@ -1,0 +1,81 @@
+.comment-list {
+  margin-top: 20px;
+}
+
+.comment-item {
+  display: flex;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fefefe;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.comment-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+  object-fit: cover;
+}
+
+.comment-details {
+  flex-grow: 1;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.comment-header strong {
+  color: #28a745;
+  font-size: 1.1em;
+}
+
+.comment-header span {
+  font-size: 0.85em;
+  color: #999;
+}
+
+.comment-email {
+  font-size: 0.9em;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+.comment-body {
+  font-size: 1em;
+  color: #333;
+}
+
+.comment-form {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.comment-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.comment-form input,
+.comment-form textarea {
+  margin-bottom: 15px;
+}
+
+.comment-form button {
+  background-color: #28a745;
+}
+
+.comment-form button:hover {
+  background-color: #218838;
+}
