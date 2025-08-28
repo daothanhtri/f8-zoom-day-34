@@ -40,7 +40,6 @@ function ProductListApp() {
   if (loading) {
     return (
       <div className="container">
-        <h2>Product List</h2>
         <p className="loading-message">Đang tải...</p>
       </div>
     );
